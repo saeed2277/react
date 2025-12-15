@@ -1,0 +1,47 @@
+.footer-top {
+  background-color: #2C3E50; 
+}
+
+.footer-top h6 {
+  font-weight: 700;
+}
+
+.footer-top p {
+  opacity: 0.9;
+}
+
+.footer-logo {
+  width: 64px;
+  height: auto;
+}
+
+.btn-social {
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.15rem;
+  border-width: 1px;
+  opacity: 0.95;
+}
+
+.btn-social i {
+  line-height: 1;
+}
+
+.btn-social:hover {
+  color: #0b1f3a !important;
+  background-color: #fff !important;
+}
+
+.footer-bottom {
+  background-color: #1A252F; 
+}
+
+@media (max-width: 575.98px) {
+  .footer-top .text-md-end {
+    text-align: left !important;
+    margin-top: 1rem;
+  }
+}

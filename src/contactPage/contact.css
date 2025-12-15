@@ -1,0 +1,64 @@
+.contact-section {
+  min-height: 100vh;
+  background-color: #fff; /* white background */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Decorative lines + star */
+.decorative {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #2C3E50;
+}
+h1{
+color: #2C3E50;
+}
+.decorative .line {
+  display: block;
+  height: 3px;
+  background: #2C3E50;
+  width: 80px;
+}
+
+.decorative-star {
+  color: #2C3E50;
+  font-size: 1.2rem;
+}
+
+/* Form styling */
+.contact-form .form-control {
+  border: none !important;
+  border-bottom: 2px solid #ddd !important;
+  background-color: transparent !important;
+  color: #333;
+  font-size: 0.95rem;
+  padding: 0.75rem 0;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.contact-form .form-control::placeholder {
+  color: #999 !important;
+}
+
+.contact-form .form-control:focus {
+  background-color: transparent !important;
+  color: #333;
+  border-bottom-color: none !important;
+  box-shadow: none !important;
+  outline: none;
+}
+
+.contact-form .btn {
+  padding: 0.45rem;
+  border-radius: 4px;
+background-color: #1ABC9C;
+color: white;
+
+}
+
+
+

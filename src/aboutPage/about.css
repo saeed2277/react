@@ -1,0 +1,28 @@
+.about-section {
+  min-height: 100vh;
+  background-color: #1ABC9C; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.decorative {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+}
+
+.decorative .line {
+  display: block;
+  height: 4px;
+  background: white;
+  width: 80px;
+}
+
+.decorative-star {
+  color: #fff;
+  font-size: 1rem;
+}
+
